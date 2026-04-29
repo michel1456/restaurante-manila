@@ -1,0 +1,252 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000000;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+p{
+    font-family: 'Cormorant Garamond', serif;
+}
+
+header {
+    background-color: #1a191936;
+    color: white;
+    text-align: center;
+}
+
+nav {
+    background-color: #22221d0e;
+    padding: 5px;
+    text-align: center;
+    border-radius: 100px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-family: 'Eczar', serif;
+    font-size: 20px;
+}
+
+nav a:hover{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    padding: 3px;
+    border-radius: 10px;
+}
+.hero1{
+    background-color: rgba(0, 0, 0, 0.808);
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    margin: 50px auto;
+    text-align: center;
+    font-family: 'Eczar', serif;
+}
+
+.hero {
+    background-image: url('../Img/carru1.jpg');
+    text-align: center; 
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: 300px 0;
+    background-attachment: fixed;
+    
+}
+
+
+.hero a {
+    background-color: #444;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+
+.menu {
+    padding: 50px 0;
+    text-align: center;
+}
+
+.menu-item {
+    margin: 20px;
+    padding: 20px;
+    background-color: #f7f7f7;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.Carrusel{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 3%;
+}
+ .Carrusel img{
+    width: 0px;
+    flex-grow: 1;
+    object-fit: cover;
+    opacity: .8;
+    transition: .5s ease;
+}
+.Carrusel img:hover{
+    cursor: crosshair;
+    width: 300px;
+    opacity: 1;
+    filter: contrast(120%);
+}
+
+.Carrusel {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.Carrusel img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+.Conoce{
+    color: #fffcfc;
+    font-family: 'Eczar', serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+
+.Mconoce{
+    background-color: #0000002a;
+}
+
+.Sub-menu{
+    color: #ddd;
+}
+
+.Menu{
+    background-image: url(../Img/fonodcarr.jpg);
+    background-size: cover;
+    background-position: center;
+   padding-bottom: 40px;
+    
+}
+
+.Tarje{
+    background-image: url(../Img/fonodta.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;  
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: 100px ;
+    background-attachment: fixed;
+}
+
+.card {
+    background-color: #080808d8;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 5px auto;
+    padding: 10px;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.card img {
+    max-width: 100%;
+    height: auto;
+}
+
+.card p {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.ah {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.ah1:hover{
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.Boton {
+    background-color: #444;
+    color: rgb(255, 254, 254);
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.Boton:hover {
+    background-color: #000000;
+    color: #fff8f8;
+}
+
+  .site-footer {
+    background-color: #1a191936;
+    color: #fff;
+    padding: 5px;
+
+  }
+
+  .contenido{
+    margin-top: 0;
+  }
+  
+  .site-footer a {
+    color: #fff;
+    text-decoration: none;
+  }
+  
+  .containers {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  
+  .footer-content {
+    display: flex;
+    justify-content: space-between;
+     align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .logo img {
+    max-width: 300px;
+  }
+  
+  .social-media a {
+    margin: 0 10px;
+    display: inline-block;
+  }
+  
+  .social-media img {
+    max-width: 30px; 
+  }
+  
+  .footer-links {
+    text-align: center;
+  }
+  
+  .footer-links p {
+    margin-top: 5px;
+  }

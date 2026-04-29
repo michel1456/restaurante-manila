@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Css/Estilos4.css">
+    <link rel="stylesheet" href="../Css/Esstilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cardo:wght@700&family=Raleway:ital,wght@0,500;1,700&family=Source+Code+Pro:ital,wght@1,300&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/jpg" href="../Img/Logofondonegro.ico"/>
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <a href="#"><img src="../Img/Logo.proyecto.png"></a>
+    </header>
+    
+    <nav>
+        <a href="../index.html">Inicio</a>
+        <a href="../Paginas/Comida.html">Comidas</a>
+        <a href="#">Bebidas</a>
+        <a href="../Paginas/reservas.html">Reservaciones</a>
+        <a href="../Paginas/juego.html">Juego</a>
+    </nav>
+
+    <main>
+        <section class="form-bebidas">
+            <h1>Menú de Bebidas</h1>
+            <form id="busqueda-form">
+                <input type="text" id="nbebida" placeholder="Nombre de la Bebida">
+                <button type="button" onclick="buscarPornombre()">Buscar por Nombre</button>
+
+                <input type="text" id="ningrediente" placeholder="Nombre del Ingrediente">
+                <button type="button" onclick="IngredientePorNombre()">Buscar por Ingrediente</button>
+                
+                <label for="tipo-bebida">Tipo de Bebida:</label>
+                <select id="tipo-bebida">
+                    <option value="alcohol">Alcohólica</option>
+                    <option value="sin-alcohol">Sin Alcohol</option>
+                </select>
+                <button type="button" onclick="FiltrarPorTipo()">Buscar</button>
+                
+                <label for="cate-bebida">Categoría:</label>
+                <select id="cate-bebida">
+                    <option value="Ordinaria">Ordinaria</option>
+                    <option value="Cóctel">Cóctel</option>
+                </select>
+                <button type="button" onclick="FiltrarPorCategoria()" >Buscar</button>
+            </form>
+
+            <div>
+            </div>
+        </section>
+
+        <div class="tarjetas-container" id="bebidasInfo">>
+        
+        </div>
+    
+  </main>
+
+  <div class="contenido">
+    <footer class="site-footer">
+        <div class="container">
+          <div class="footer-content">
+            <div class="logo">
+                <a href="#"><img src="../Img/Logo.proyecto.png"></a>                
+            </div>
+            <div class="social-media">
+              <a href="https://m.facebook.com/login/?locale=es_ES" target="_blank"><img src="../Img/facebook.png" alt="Facebook"></a>
+              <a href="https://www.instagram.com/" target="_blank"><img src="../Img/instagram.png" alt="Instagram"></a>
+              <a href="https://twitter.com/?lang=es"target="_blank"><img src="../Img/gorjeo.png" alt="Twitter"></a>
+            </div>
+          </div>
+          <div class="footer-links">
+            <a href="politica-de-privacidad.html">Política de Privacidad</a>
+            <p> © Todos los derechos reservados.</p>
+          </div>
+        </div>
+     </footer>
+</div>
+
+
+    <script src="../Js/bebidas.js" ></script>
+
+</body>
+</html>

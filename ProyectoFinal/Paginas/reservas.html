@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="../Css/Estilos3.css">
+    <link rel="stylesheet" href="../Css/Esstilos.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cardo:wght@700&family=Raleway:ital,wght@0,500;1,700&family=Source+Code+Pro:ital,wght@1,300&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/jpg" href="../Img/Logofondonegro.ico"/>
+    <title>MANILA</title>
+</head>
+<body>
+    <header>
+        <a href="../index.html"><img src="../Img/Logo.proyecto.png"></a>
+    </header>
+    
+    <nav>
+        <a href="../index.html">Inicio</a>
+        <a href="../Paginas/Comida.html">Comidas</a>
+        <a href="../Paginas/Bebidas.html">Bebidas</a>
+        <a href="#">Reservaciones</a>
+        <a href="../Paginas/juego.html">Juego</a>
+    </nav>
+    </header>
+
+    <div class="conte">
+        <div class="container">
+            <div class="form-card">
+                <section class="form-register">
+                    <h4>RESERVAS</h4>
+                    <label for="">Nombre Completo</label>
+                    <input class="controls" type="text" name="nombres" id="nombres" placeholder="Ingrese su Nombre Completo">
+                    <label for="">Numero de Cedula</label>
+                    <input class="controls" type="number" name="cedula" id="cedula" placeholder="Ingrese su cedula">
+                    <label for="">Numero de Telefono</label>
+                    <input class="controls" type="number" name="numero" id="numero" placeholder="Ingrese su número telefónico">
+                    <label for="">Cantidad de Personas</label>
+                    <input class="controls" type="number" name="numerop" id="numerop" placeholder="Ingrese cantidad de personas a reservar">
+                    <label for="">Fecha</label>
+                    <input class="controls" type="date" name="fecha" id="fecha">
+                    <label for="">Hora</label>
+                    <input class="controls" type="time" name="hora" id="hora">
+                    <button class="Boton" type="button" name="reservas" id="reservas" onclick="guardarReserva()">Guardar Reserva</button>
+                    <button class="Boton" type="button" name="lista" id="lista" onclick="IniciarSesion()">Ingresar</button>
+                </section>
+            </div>
+        </div > 
+    </div>
+    <div class="Centerta">
+             <table id="reservaTable" style="display: none;">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Cédula</th>
+                    <th>Teléfono</th>
+                    <th>Personas</th>
+                    <th>Fecha</th>
+                    <th>Hora</th>
+                </tr>
+            </thead>
+            <tbody id="reservaTableBody">
+
+            </tbody>
+        </table>
+        <input type="date" style="display: none;" id="fechaFiltro">
+        <button class="Boton" style="display: none;" type="button" name="filtrar" id="filtrar" onclick="mostrarReservas()">Filtrar por Fecha</button>
+    
+    </div>
+
+    <div class="contenido">
+        <footer class="site-footer">
+            <div class="containers">
+              <div class="footer-content">
+                <div class="logo">
+                    <a href="../index.html"><img src="../Img/Logo.proyecto.png"></a>                </div>
+                <div class="social-media">
+                  <a href="https://m.facebook.com/login/?locale=es_ES" target="_blank"><img src="../Img/facebook.png" alt="Facebook"></a>
+                  <a href="https://www.instagram.com/" target="_blank"><img src="../Img/instagram.png" alt="Instagram"></a>
+                  <a href="https://twitter.com/?lang=es" target="_blank"><img src="../Img/gorjeo.png" alt="Twitter"></a>
+                </div>
+              </div>
+              <div class="footer-links">
+                <a href="politica-de-privacidad.html">Política de Privacidad</a>
+                <p> © Todos los derechos reservados.</p>
+              </div>
+            </div>
+          </footer>
+    
+    <script src="../js/reservas.js"></script>
+</body>
+</html>

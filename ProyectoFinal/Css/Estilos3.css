@@ -1,0 +1,121 @@
+/* Estilo general de la página */
+.conte{
+  background-image: url('../Img/fondoFormulario.jpg'); 
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  padding-top: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding-bottom: 40px;
+}
+
+
+.form-card {
+  background-color: rgba(0, 0, 0, 0.863); 
+  border-radius: 15px;
+  padding: 30px;
+  width: 400px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  color: white;
+}
+
+.form-card h4 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #ffffff;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.form-card label{
+  font-family: 'Eczar', serif;
+}
+
+
+.controls {
+  width: 100%;
+  background: rgba(83, 96, 109, 0.8); 
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  border: none;
+  font-family: 'calibri';
+  font-size: 18px;
+  color: white;
+}
+
+
+.form-card .Boton {
+  width: 100%;
+  background: #e9af32;
+  border: none;
+  padding: 12px;
+  color: rgb(0, 0, 0);
+  margin: 16px 0;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.form-card .Boton:hover {
+  background-color: #85f838; 
+  color: black;
+}
+
+.Centerta{
+  text-align: center;
+    margin: 0 auto;
+    max-width: 80%; 
+    overflow-x: auto; 
+    background-color: rgba(27, 25, 25, 0.849); 
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+}
+
+#reservaTable {
+  border-collapse: collapse;
+  margin: 20px 0;
+  background-color: rgba(0, 0, 0, 0.7); 
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  
+}
+
+#reservaTable th {
+  background-color: #333;
+  color: white;
+  font-weight: bold;
+  padding: 10px;
+  text-align: center;
+  font-family: 'Eczar', serif;
+}
+
+#reservaTable td {
+  border: 2px solid #ccc;
+  padding: 10px;
+  color: rgb(255, 255, 255);
+}
+
+#reservaTable tbody tr:nth-child(odd) {
+  background-color: rgba(83, 96, 109, 0.8); 
+}
+
+#reservaTable tbody tr:hover {
+  background-color:  #968c32;
+  color:#333;
+}
+
+#reservaTable button{
+  text-align: center;
+  background-color: azure;
+}
